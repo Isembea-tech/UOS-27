@@ -10,7 +10,7 @@ UOS เป็นระบบปฏิบัติการจำลองที�
 
 ### ไฟล์ในโปรเจกต์
 
-- `UOS_27_0___Ultrasmooth_OS__1_.html` ตัวระบบทั้งหมด รวมโค้ด วอลเปเปอร์ และแอปย่อยไว้ในไฟล์นี้
+- `index.html` ตัวระบบทั้งหมด รวมโค้ด วอลเปเปอร์ และแอปย่อยไว้ในไฟล์นี้
 - `UOS_27_0_Ultrasmooth.zip` ไฟล์เดียวกันที่บีบอัดแล้ว สำหรับดาวน์โหลด (ต้องแตกไฟล์ก่อนใช้งาน)
 
 ### วิธีเปิดใช้งาน
@@ -37,7 +37,7 @@ UOS เป็นระบบปฏิบัติการจำลองที�
 
 ข้อมูลทั้งหมดเก็บในเบราว์เซอร์ของเครื่องนั้น (localStorage) ไม่ได้ส่งขึ้นเซิร์ฟเวอร์ ข้อมูลจะหายถ้าล้างข้อมูลเว็บไซต์ของเบราว์เซอร์ จึงควรส่งออกไฟล์สำรองเป็นระยะ
 
-**การย้ายจากเวอร์ชันเก่า** เมื่อเปิดครั้งแรก ระบบจะคัดลอกการตั้งค่าจากเวอร์ชัน 26.7 และรุ่นทดลองเก่า (`isembea-reborn-v11`) มาให้อัตโนมัติ ถ้ามีข้อมูล 27.0 อยู่แล้วจะใช้ข้อมูลนั้นและไม่ยุ่งกับข้อมูลเก่า
+**การย้ายจากเวอร์ชันเก่า** เมื่อเปิดครั้งแรก ระบบจะคัดลอกการตั้งค่าจากเวอร์ชัน 26.7 และรุ่นทดลองเก่า (`isembea 26.8 beta`) มาให้อัตโนมัติ ถ้ามีข้อมูล 27.0 อยู่แล้วจะใช้ข้อมูลนั้นและไม่ยุ่งกับข้อมูลเก่า
 
 ### ข้อควรรู้
 
@@ -48,7 +48,7 @@ UOS เป็นระบบปฏิบัติการจำลองที�
 ### ประวัติเวอร์ชัน
 
 - **27.0** เปลี่ยนชื่อเวอร์ชันทั้งระบบจาก 26.8 และย้ายการเก็บข้อมูลไปใช้ key ใหม่พร้อมการย้ายข้อมูลอัตโนมัติ
-- **26.8** เวอร์ชันก่อนหน้า มีการปรับปรุงหน้าตาและฟีเจอร์หลายส่วน
+- **26.7** เวอร์ชันก่อนหน้า มีการปรับปรุงหน้าตาและฟีเจอร์หลายส่วน
 
 ---
 
@@ -58,7 +58,7 @@ UOS is a simulated operating system that runs entirely in a web browser, package
 
 ### Project files
 
-- `UOS_27_0___Ultrasmooth_OS__1_.html` The complete system. Code, wallpapers, and sub-apps are all bundled in this file.
+- `index.html` The complete system. Code, wallpapers, and sub-apps are all bundled in this file.
 - `UOS_27_0_Ultrasmooth.zip` The same file, compressed for download (extract it before use).
 
 ### How to run
@@ -96,4 +96,4 @@ All data is saved in the browser's localStorage on that device. Nothing is sent 
 ### Version history
 
 - **27.0** Renamed the system version from 26.8, and moved data storage to new keys with automatic migration.
-- **26.8** Previous version with visual and feature improvements.
+- **26.7** Previous version with visual and feature improvements.
